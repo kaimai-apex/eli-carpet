@@ -1,0 +1,98 @@
+export const business = {
+  slug: "eli-carpet",
+  legalName: "Eli Carpet & Upholstery Cleaning",
+  displayName: "Eli Carpet & Upholstery",
+  tagline: "Frankford Ave's Carpet Craftsmen",
+  metaDescription:
+    "Eli Carpet & Upholstery — Mayfair's trusted carpet, upholstery, and antique rug cleaning specialists on Frankford Ave. Open 7 days, 5am–10pm. Fair prices. Call (445) 203-2598.",
+  phone: "(445) 203-2598",
+  phoneRaw: "4452032598",
+  email: "info@elicarpet.com",
+  url: "https://eli.meratech.co",
+  address: {
+    street: "8914 Frankford Ave",
+    city: "Philadelphia",
+    state: "PA",
+    zip: "19136",
+  },
+  geo: { lat: 40.0349, lng: -75.0656 },
+  hours: {
+    mon: "5:00 AM – 10:00 PM",
+    tue: "5:00 AM – 10:00 PM",
+    wed: "5:00 AM – 10:00 PM",
+    thu: "5:00 AM – 10:00 PM",
+    fri: "5:00 AM – 10:00 PM",
+    sat: "5:00 AM – 10:00 PM",
+    sun: "5:00 AM – 10:00 PM",
+  },
+  hoursDisplay: "Mon–Sun 5am–10pm",
+  license: "Licensed & Insured",
+  ownerName: "David",
+  knownTechs: ["David", "Tanner", "Grant"],
+  yearsInBusiness: 8,
+  googleRating: 4.7,
+  googleReviewCount: 38,
+  serviceArea: [
+    "Mayfair",
+    "Holmesburg",
+    "Tacony",
+    "Frankford",
+    "Bridesburg",
+    "Rhawnhurst",
+    "Bustleton",
+    "Northeast Philadelphia",
+    "Lower Bucks County",
+  ],
+  brand: {
+    primary: "#1F1A17",
+    accent: "#D4A574",
+    accentDark: "#B8894F",
+    cream: "#FAF6F0",
+    stone: "#E8DFD3",
+    charcoal: "#171311",
+    muted: "#7A6E64",
+  },
+  pillars: [
+    {
+      name: "Craftsmanship",
+      desc: "We treat your antique rug like it's our grandmother's. Careful work, every time.",
+    },
+    {
+      name: "Open Late",
+      desc: "5am to 10pm, seven days a week. We work around your schedule.",
+    },
+    {
+      name: "Honest Pricing",
+      desc: "We stick to our quote. No hidden fees, no upsells.",
+    },
+  ],
+  advantagePoints: [
+    "Specialists in antique and area rugs — careful, craftsman-level care that protects delicate fibers and restores original color and softness.",
+    "Open 5am to 10pm, seven days a week. Rental turnovers, home sales, and last-minute jobs — we work around your schedule.",
+    "Honest, upfront pricing with no surprises. David, Tanner, and Grant show up on time and stick to the quote every time.",
+  ],
+  hero: {
+    h1: "Frankford Ave's Carpet Cleaning Craftsmen",
+    sub: "Family-run carpet, upholstery, and antique rug cleaning in Mayfair/Holmesburg. Honest prices. Same-day quotes. Open 7 days, 5am to 10pm — because we know you've got a life.",
+    ctaPrimary: "Get Instant Estimate",
+    ctaSecondary: "Call (445) 203-2598",
+  },
+  og: {
+    title: "Eli Carpet & Upholstery — Frankford Ave Craftsmen",
+    sub: "Carpet · Upholstery · Antique Rugs · Stain Removal",
+    foot: "Mayfair, Philadelphia · (445) 203-2598",
+  },
+  social: {
+    facebook: "",
+    instagram: "",
+  },
+  offeredServices: [
+    "carpet",
+    "upholstery",
+    "area-rug",
+    "antique-rug",
+    "stain-removal",
+  ] as const,
+} as const;
+
+export type OfferedService = (typeof business.offeredServices)[number];
